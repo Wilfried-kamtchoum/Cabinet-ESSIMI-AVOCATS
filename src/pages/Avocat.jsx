@@ -37,17 +37,20 @@ export default function Avocat() {
         <div className="container avocat-profile">
           <div className="avocat-photo-col">
             <div className="avocat-photo-box">
-              <div className="avocat-photo-initials">GFE</div>
-              <p className="photo-note">[Photo professionnelle à insérer]</p>
+              <img src={require('../WhatsApp Image 2026-12-13 at 14.24.25.jpeg')} alt="Maître Georges Fleurik ESSIMI ZIBI" style={{width:'100%',height:'100%',objectFit:'cover',borderRadius:'8px'}} />
             </div>
             <div className="avocat-card-info">
+              <div className="info-row">
+                <span className="info-label">Titre</span>
+                <span>Docteur (PhD) en Droit Public</span>
+              </div>
               <div className="info-row">
                 <span className="info-label">Barreau</span>
                 <span>Barreau du Cameroun</span>
               </div>
               <div className="info-row">
                 <span className="info-label">Localisation</span>
-                <span>Yaoundé, Cameroun</span>
+                <span>Avenue Jean-Paul II, Yaoundé</span>
               </div>
               <div className="info-row">
                 <span className="info-label">Téléphone</span>
@@ -66,17 +69,22 @@ export default function Avocat() {
             <div className="gold-line" />
 
             <p>
-              Maître Georges Fleurik ESSIMI ZIBI est avocat inscrit au Barreau du Cameroun,
-              exerçant au sein du Cabinet ESSIMI-AVOCATS basé à Yaoundé.
+              Maître Georges Fleurik ESSIMI ZIBI est un juriste et avocat camerounais dont le parcours
+              associe activités académiques, recherche juridique et pratique professionnelle au sein
+              du Cabinet ESSIMI-AVOCATS basé à Yaoundé.
             </p>
-            <p>
-              Il s'est distingué par son expertise en droit des affaires et en droit OHADA,
-              avec des interventions documentées devant la Cour Commune de Justice et d'Arbitrage
-              (CCJA), la plus haute juridiction de l'espace OHADA.
-            </p>
-            <p className="info-placeholder">
-              [Parcours académique, formations et distinctions à compléter par le cabinet.]
-            </p>
+
+            <h3>Formation Académique</h3>
+            <ul className="competences-list">
+              <li><span className="material-icons" style={{fontSize:'14px',verticalAlign:'middle',marginRight:'6px'}}>chevron_right</span>Docteur (PhD) en droit public</li>
+              <li><span className="material-icons" style={{fontSize:'14px',verticalAlign:'middle',marginRight:'6px'}}>chevron_right</span>Ancien étudiant chercheur à l'École doctorale de la Faculté des sciences juridiques et politiques de l'Université de Douala</li>
+            </ul>
+
+            <h3>Activités Académiques & Scientifiques</h3>
+            <ul className="competences-list">
+              <li><span className="material-icons" style={{fontSize:'14px',verticalAlign:'middle',marginRight:'6px'}}>chevron_right</span>Chef du département des sciences juridiques à l'établissement Oloume Timoléon</li>
+              <li><span className="material-icons" style={{fontSize:'14px',verticalAlign:'middle',marginRight:'6px'}}>chevron_right</span>Publication scientifique : <em>« Les nouvelles sources du droit des marchés financiers »</em> — juin 2022</li>
+            </ul>
 
             <h3>Domaines de Compétence</h3>
             <ul className="competences-list">

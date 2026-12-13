@@ -40,7 +40,7 @@ export default function Footer() {
             <h4>Contact</h4>
             <ul>
               <li><span className="material-icons" style={{fontSize:'16px',verticalAlign:'middle',marginRight:'6px'}}>phone</span>+237 677 961 012</li>
-              <li><span className="material-icons" style={{fontSize:'16px',verticalAlign:'middle',marginRight:'6px'}}>location_on</span>BP 5164, Yaoundé, Cameroun</li>
+              <li><span className="material-icons" style={{fontSize:'16px',verticalAlign:'middle',marginRight:'6px'}}>location_on</span>Avenue Jean-Paul II, Yaoundé</li>
               <li>
                 <a
                   href="https://wa.me/237677961012"

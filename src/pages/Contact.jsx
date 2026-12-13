@@ -1,9 +1,19 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import PageHero from '../components/PageHero';
 import './Contact.css';
 
 export default function Contact() {
-  const [form, setForm] = useState({ nom: '', email: '', telephone: '', sujet: '', message: '', type: 'message' });
+  const location = useLocation();
+  const defaultType = new URLSearchParams(location.search).get('type') === 'rdv' ? 'rdv' : 'message';
+  const [form, setForm] = useState({ nom: '', email: '', telephone: '', sujet: '', message: '', type: defaultType });
+  const [sent, setSent] = useState(false);
+
+  useEffect(() => {
+    if (defaultType === 'rdv') {
+      document.querySelector('.form-type-tabs button:last-child')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }, [defaultType]);
   const [sent, setSent] = useState(false);
 
   const handle = e => setForm({ ...form, [e.target.name]: e.target.value });
@@ -48,14 +58,14 @@ export default function Contact() {
                 <div className="ci-icon"><span className="material-icons">email</span></div>
                 <div>
                   <div className="ci-label">Email</div>
-                  <span className="placeholder-info">[Email à confirmer par le cabinet]</span>
+                  <span>Non confirmé</span>
                 </div>
               </div>
               <div className="contact-item">
                 <div className="ci-icon"><span className="material-icons">map</span></div>
                 <div>
                   <div className="ci-label">Adresse physique</div>
-                  <span className="placeholder-info">[Adresse à confirmer par le cabinet]</span>
+                  <span>VGW3+X52, Avenue Jean-Paul II, Yaoundé</span>
                 </div>
               </div>
             </div>
@@ -70,8 +80,15 @@ export default function Contact() {
             </a>
 
             <div className="map-placeholder">
-              <p><span className="material-icons" style={{fontSize:'16px',verticalAlign:'middle',marginRight:'4px'}}>location_on</span>Carte Google Maps</p>
-              <p className="map-note">[À activer après confirmation de l'adresse physique]</p>
+              <iframe
+                title="Cabinet ESSIMI-AVOCATS"
+                src="https://www.google.com/maps?q=VGW3%2BX52,+Avenue+Jean-Paul+II,+Yaound%C3%A9&output=embed"
+                width="100%"
+                height="220"
+                style={{border:0, borderRadius:'8px'}}
+                allowFullScreen
+                loading="lazy"
+              />
             </div>
           </div>
 

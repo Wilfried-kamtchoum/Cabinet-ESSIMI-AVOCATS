@@ -33,7 +33,7 @@ export default function Home() {
             expertise et confidentialité dans toutes vos affaires juridiques.
           </p>
           <div className="hero-actions">
-            <Link to="/contact" className="btn-primary">Prendre Rendez-vous</Link>
+            <Link to="/contact?type=rdv" className="btn-primary">Prendre Rendez-vous</Link>
             <Link to="/services" className="btn-outline">Nos Services</Link>
           </div>
         </div>
@@ -77,8 +77,7 @@ export default function Home() {
       <section className="section section-alt avocat-highlight">
         <div className="container avocat-grid">
           <div className="avocat-img-placeholder">
-            <div className="avocat-initials">GFE</div>
-            <p className="avocat-img-note">[Photo professionnelle à insérer]</p>
+            <img src={require('../WhatsApp Image 2026-12-13 at 14.24.25.jpeg')} alt="Maître Georges Fleurik ESSIMI ZIBI" style={{width:'100%',height:'100%',objectFit:'cover',borderRadius:'8px'}} />
           </div>
           <div className="avocat-text">
             <p className="section-eyebrow">Notre Avocat</p>
@@ -121,7 +120,7 @@ export default function Home() {
           <h2>Besoin d'un Conseil Juridique ?</h2>
           <p>Contactez le Cabinet ESSIMI-AVOCATS pour un premier entretien.</p>
           <div className="cta-actions">
-            <Link to="/contact" className="btn-primary">Nous Contacter</Link>
+            <Link to="/contact?type=rdv" className="btn-primary">Prendre Rendez-vous</Link>
             <a href="https://wa.me/237677961012" target="_blank" rel="noreferrer" className="btn-whatsapp">
               <span className="material-icons" style={{fontSize:'18px',verticalAlign:'middle',marginRight:'6px'}}>chat</span>WhatsApp
             </a>
