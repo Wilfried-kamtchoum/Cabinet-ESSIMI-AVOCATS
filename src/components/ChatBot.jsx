@@ -76,11 +76,15 @@ function detectLang(input) {
   return enCount >= 1 ? 'en' : 'fr';
 }
 
+function normalize(str) {
+  return str.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ');
+}
+
 function getBotResponse(input) {
-  const lower = input.toLowerCase();
+  const lower = normalize(input);
   const lang = detectLang(input);
   for (const item of FAQ) {
-    if (item.keywords.some(k => lower.includes(k))) return item[lang];
+    if (item.keywords.some(k => lower.includes(normalize(k)))) return item[lang];
   }
   return lang === 'en'
     ? 'Thank you for your question. For a precise answer, please contact us at +237 677 961 012 or via our contact form. Maître ESSIMI ZIBI will be happy to assist you.'
