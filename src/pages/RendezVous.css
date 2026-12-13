@@ -1,0 +1,217 @@
+.rdv-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* SIDEBAR */
+.rdv-contact-card {
+  background: var(--navy);
+  color: white;
+  padding: 36px 28px;
+  text-align: center;
+}
+
+.rdv-avatar {
+  width: 80px;
+  height: 80px;
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0 auto 16px;
+  font-family: 'Playfair Display', serif;
+}
+
+.rdv-contact-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+
+.rdv-contact-card p {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 0;
+}
+
+.rdv-divider {
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  margin: 20px 0;
+}
+
+.rdv-info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+.rdv-info-item .material-icons {
+  font-size: 18px;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.rdv-info-item span:not(.material-icons),
+.rdv-info-item a {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+}
+
+.rdv-info-item a:hover { color: var(--gold); }
+
+.rdv-whatsapp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #25D366;
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 20px;
+  transition: background 0.3s;
+}
+
+.rdv-whatsapp:hover { background: #1ebe5d; }
+
+.rdv-note {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: rgba(201,168,76,0.08);
+  border-left: 3px solid var(--gold);
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.rdv-note .material-icons { font-size: 18px; color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+.rdv-note p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; margin: 0; }
+
+/* FORMULAIRE */
+.rdv-form { display: flex; flex-direction: column; }
+
+.rdv-section-label {
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  margin: 24px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--gray-mid);
+}
+
+.rdv-section-label:first-child { margin-top: 0; }
+
+.rdv-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.rdv-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.rdv-group label {
+  font-size: 0.82rem;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.rdv-privacy {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.rdv-privacy .material-icons { font-size: 16px; color: var(--gold); }
+
+.rdv-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  font-size: 1rem;
+  padding: 16px;
+}
+
+/* SUCCESS */
+.rdv-success {
+  max-width: 560px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 60px 40px;
+  border: 1px solid var(--gray-mid);
+}
+
+.rdv-success-icon {
+  width: 70px;
+  height: 70px;
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0 auto 24px;
+}
+
+.rdv-success h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.rdv-success p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.rdv-success-info {
+  background: var(--gray);
+  padding: 20px;
+  margin-bottom: 28px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rdv-success-info div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+}
+
+.rdv-success-info span { color: var(--text-muted); }
+.rdv-success-info strong { color: var(--navy); }
+
+@media (max-width: 900px) {
+  .rdv-layout { grid-template-columns: 1fr; }
+  .rdv-row { grid-template-columns: 1fr; }
+}

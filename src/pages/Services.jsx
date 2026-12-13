@@ -94,7 +94,7 @@ export default function Services() {
         <div className="container">
           <h2>Votre situation ne correspond à aucune catégorie ?</h2>
           <p>Contactez-nous. Nous étudierons votre dossier et vous orienterons vers la meilleure solution.</p>
-          <a href="/contact?type=rdv" className="btn-primary">Prendre Rendez-vous</a>
+          <a href="/rendez-vous" className="btn-primary">Prendre Rendez-vous</a>
         </div>
       </section>
     </main>

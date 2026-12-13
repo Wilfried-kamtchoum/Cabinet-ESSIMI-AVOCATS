@@ -33,7 +33,7 @@ export default function Home() {
             expertise et confidentialité dans toutes vos affaires juridiques.
           </p>
           <div className="hero-actions">
-            <Link to="/contact?type=rdv" className="btn-primary">Prendre Rendez-vous</Link>
+            <Link to="/rendez-vous" className="btn-primary">Prendre Rendez-vous</Link>
             <Link to="/services" className="btn-outline">Nos Services</Link>
           </div>
         </div>
@@ -120,7 +120,7 @@ export default function Home() {
           <h2>Besoin d'un Conseil Juridique ?</h2>
           <p>Contactez le Cabinet ESSIMI-AVOCATS pour un premier entretien.</p>
           <div className="cta-actions">
-            <Link to="/contact?type=rdv" className="btn-primary">Prendre Rendez-vous</Link>
+            <Link to="/rendez-vous" className="btn-primary">Prendre Rendez-vous</Link>
             <a href="https://wa.me/237677961012" target="_blank" rel="noreferrer" className="btn-whatsapp">
               <span className="material-icons" style={{fontSize:'18px',verticalAlign:'middle',marginRight:'6px'}}>chat</span>WhatsApp
             </a>

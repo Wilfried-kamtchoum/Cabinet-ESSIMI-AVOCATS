@@ -10,6 +10,7 @@ import Avocat from './pages/Avocat';
 import Services from './pages/Services';
 import Actualites from './pages/Actualites';
 import Contact from './pages/Contact';
+import RendezVous from './pages/RendezVous';
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
         <Route path="/services" element={<Services />} />
         <Route path="/actualites" element={<Actualites />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/rendez-vous" element={<RendezVous />} />
       </Routes>
       <ChatBot />
       <Footer />

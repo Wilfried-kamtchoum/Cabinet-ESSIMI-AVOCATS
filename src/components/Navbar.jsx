@@ -45,7 +45,7 @@ export default function Navbar() {
             </li>
           ))}
           <li>
-            <Link to="/contact" className="nav-rdv">Prendre RDV</Link>
+            <Link to="/rendez-vous" className="nav-rdv">Prendre RDV</Link>
           </li>
         </ul>
       </div>
