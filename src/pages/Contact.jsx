@@ -14,7 +14,6 @@ export default function Contact() {
       document.querySelector('.form-type-tabs button:last-child')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
   }, [defaultType]);
-  const [sent, setSent] = useState(false);
 
   const handle = e => setForm({ ...form, [e.target.name]: e.target.value });
 
