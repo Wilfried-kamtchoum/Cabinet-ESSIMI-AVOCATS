@@ -3,42 +3,42 @@ import './ChatBot.css';
 
 const FAQ = [
   {
-    keywords: ['rendez-vous', 'rdv', 'consultation', 'rencontrer', 'appointment', 'meet', 'schedule', 'book'],
-    fr: 'Pour prendre rendez-vous avec Maître ESSIMI ZIBI, appelez le +237 677 961 012 ou utilisez notre formulaire en ligne sur la page Contact.',
-    en: 'To schedule an appointment with Maître ESSIMI ZIBI, call +237 677 961 012 or use our online form on the Contact page.',
+    keywords: ['rendez-vous', 'rdv', 'consultation', 'rencontrer', 'appointment', 'meet', 'schedule', 'book', 'réserver', 'disponible'],
+    fr: 'Pour prendre rendez-vous avec Maître ESSIMI ZIBI, appelez le +237 677 961 012, écrivez via WhatsApp ou utilisez la page Rendez-vous sur notre site.',
+    en: 'To schedule an appointment with Maître ESSIMI ZIBI, call +237 677 961 012, write on WhatsApp or use the Rendez-vous page on our website.',
   },
   {
-    keywords: ['ohada', 'arbitrage', 'ccja', 'arbitration', 'uniform law'],
+    keywords: ['ohada', 'arbitrage', 'ccja', 'arbitration', 'uniform law', 'acte uniforme', 'sentence'],
     fr: 'Le Cabinet ESSIMI dispose d\'une expertise reconnue en droit OHADA et arbitrage, avec des références devant la CCJA (Cour Commune de Justice et d\'Arbitrage).',
     en: 'Cabinet ESSIMI has recognized expertise in OHADA law and arbitration, with references before the CCJA (Common Court of Justice and Arbitration).',
   },
   {
-    keywords: ['honoraires', 'tarif', 'prix', 'coût', 'frais', 'fees', 'cost', 'price', 'rate', 'charge'],
+    keywords: ['honoraires', 'tarif', 'prix', 'coût', 'frais', 'fees', 'cost', 'price', 'combien', 'payer'],
     fr: 'Les honoraires varient selon la nature et la complexité du dossier. Contactez-nous au +237 677 961 012 pour un premier entretien.',
     en: 'Fees vary depending on the nature and complexity of the case. Contact us at +237 677 961 012 for an initial consultation.',
   },
   {
-    keywords: ['droit des affaires', 'entreprise', 'société', 'commercial', 'business law', 'company', 'corporate', 'contract'],
-    fr: 'Nous accompagnons les entreprises en droit des affaires : création de sociétés, contrats commerciaux, litiges, restructuration et conformité OHADA.',
+    keywords: ['droit des affaires', 'entreprise', 'société', 'commercial', 'business law', 'company', 'corporate', 'contract', 'création', 'sarl', 'sa'],
+    fr: 'Nous accompagnons les entreprises en droit des affaires : création de sociétés, contrats commerciaux, litiges, restructuration et conformité OHADA.',
     en: 'We assist businesses in commercial law: company formation, commercial contracts, disputes, restructuring and OHADA compliance.',
   },
   {
-    keywords: ['contact', 'adresse', 'localisation', 'où', 'téléphone', 'address', 'location', 'phone', 'reach', 'find'],
-    fr: 'Cabinet ESSIMI-AVOCATS — BP 5164, Yaoundé, Cameroun. Tél : +237 677 961 012. Vous pouvez aussi nous écrire via le formulaire de contact.',
-    en: 'Cabinet ESSIMI-AVOCATS — BP 5164, Yaoundé, Cameroon. Tel: +237 677 961 012. You can also reach us via the contact form.',
+    keywords: ['contact', 'adresse', 'localisation', 'où', 'téléphone', 'address', 'location', 'phone', 'reach', 'joindre', 'bureau'],
+    fr: 'Cabinet ESSIMI-AVOCATS — Avenue Jean-Paul II, Yaoundé, Cameroun. Tél : +237 677 961 012. Vous pouvez aussi nous écrire via le formulaire de contact.',
+    en: 'Cabinet ESSIMI-AVOCATS — Avenue Jean-Paul II, Yaoundé, Cameroon. Tel: +237 677 961 012. You can also reach us via the contact form.',
   },
   {
-    keywords: ['avocat', 'maître', 'essimi', 'georges', 'lawyer', 'attorney', 'counsel', 'barrister'],
-    fr: 'Maître Georges Fleurik ESSIMI ZIBI est avocat inscrit au Barreau du Cameroun, avec une expertise en droit des affaires, droit OHADA et contentieux judiciaire.',
-    en: 'Maître Georges Fleurik ESSIMI ZIBI is a lawyer registered at the Cameroon Bar, with expertise in business law, OHADA law and litigation.',
+    keywords: ['avocat', 'maître', 'essimi', 'georges', 'lawyer', 'attorney', 'counsel', 'barrister', 'fleurik', 'zibi', 'phd', 'docteur'],
+    fr: 'Maître Georges Fleurik ESSIMI ZIBI est Docteur (PhD) en droit public, avocat au Barreau du Cameroun, expert en droit des affaires, droit OHADA et contentieux judiciaire.',
+    en: 'Maître Georges Fleurik ESSIMI ZIBI holds a PhD in public law, is a lawyer at the Cameroon Bar, expert in business law, OHADA law and litigation.',
   },
   {
-    keywords: ['services', 'domaines', 'compétences', 'pratique', 'practice', 'areas', 'expertise', 'offer'],
-    fr: 'Nos domaines : Conseil juridique, Contentieux, Droit des affaires, Droit OHADA, Arbitrage, Accompagnement des entreprises, Rédaction de documents juridiques.',
+    keywords: ['services', 'domaines', 'compétences', 'pratique', 'practice', 'areas', 'expertise', 'proposez', 'faites'],
+    fr: 'Nos domaines : Conseil juridique, Contentieux, Droit des affaires, Droit OHADA, Arbitrage, Accompagnement des entreprises, Rédaction de documents juridiques.',
     en: 'Our practice areas: Legal advice, Litigation, Business law, OHADA law, Arbitration, Corporate support, Legal drafting.',
   },
   {
-    keywords: ['contentieux', 'litige', 'tribunal', 'procédure', 'litigation', 'dispute', 'court', 'lawsuit', 'sue'],
+    keywords: ['contentieux', 'litige', 'tribunal', 'procédure', 'litigation', 'dispute', 'court', 'lawsuit', 'défendre', 'représenter'],
     fr: 'Nous représentons et défendons vos intérêts devant toutes les juridictions camerounaises, de la première instance aux juridictions supérieures.',
     en: 'We represent and defend your interests before all Cameroonian courts, from first instance to higher jurisdictions.',
   },
@@ -46,6 +46,26 @@ const FAQ = [
     keywords: ['whatsapp', 'message', 'chat', 'write', 'écrire', 'envoyer', 'send'],
     fr: 'Vous pouvez nous contacter directement via WhatsApp au +237 677 961 012 ou utiliser le formulaire de contact sur notre site.',
     en: 'You can contact us directly via WhatsApp at +237 677 961 012 or use the contact form on our website.',
+  },
+  {
+    keywords: ['horaire', 'heure', 'ouvert', 'ouverture', 'hours', 'open', 'fermé'],
+    fr: 'Le cabinet est ouvert du lundi au vendredi, de 08h00 à 18h00. Pour toute urgence, contactez-nous via WhatsApp au +237 677 961 012.',
+    en: 'The office is open Monday to Friday, from 8am to 6pm. For urgent matters, contact us via WhatsApp at +237 677 961 012.',
+  },
+  {
+    keywords: ['publication', 'article', 'recherche', 'académique', 'marchés financiers', 'auteur', 'scientifique'],
+    fr: 'Maître ESSIMI ZIBI est auteur de la publication scientifique « Les nouvelles sources du droit des marchés financiers » (juin 2022).',
+    en: 'Maître ESSIMI ZIBI authored the scientific publication "New sources of financial markets law" (June 2022).',
+  },
+  {
+    keywords: ['sni', 'samoa', 'référence', 'arrêt', 'investissement', 'national'],
+    fr: 'Maître ESSIMI ZIBI a représenté la SNI — Arrêt CCJA n°022/2020 — et SAMOA COMPANY SARL — Arrêt CCJA n°152/2022.',
+    en: 'Maître ESSIMI ZIBI represented SNI — CCJA ruling n°022/2020 — and SAMOA COMPANY SARL — CCJA ruling n°152/2022.',
+  },
+  {
+    keywords: ['rédaction', 'contrat', 'acte', 'statut', 'document', 'drafting', 'deed'],
+    fr: 'Nous rédigeons et analysons tous types de documents juridiques : contrats commerciaux, statuts de sociétés, protocoles d\'accord et actes légaux.',
+    en: 'We draft and review all types of legal documents: commercial contracts, company statutes, memoranda of understanding and legal deeds.',
   },
 ];
 
@@ -70,7 +90,7 @@ function getBotResponse(input) {
 export default function ChatBot() {
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState([
-    { from: 'bot', text: 'Bonjour / Hello! I am the assistant of Cabinet ESSIMI-AVOCATS. Comment puis-je vous aider? / How can I help you?' }
+    { from: 'bot', text: 'Bonjour / Hello! Je suis l\'assistant du Cabinet ESSIMI-AVOCATS. Comment puis-je vous aider? / How can I help you?' }
   ]);
   const [input, setInput] = useState('');
   const bottomRef = useRef(null);
