@@ -3,6 +3,11 @@ import './ChatBot.css';
 
 const FAQ = [
   {
+    keywords: ['bonjour', 'bonsoir', 'salut', 'hello', 'hi', 'bonne journee', 'bonne soiree'],
+    fr: 'Bonjour ! Je suis l\'assistant du Cabinet ESSIMI-AVOCATS. Je peux vous renseigner sur nos services, nos honoraires, nos horaires ou vous aider à prendre rendez-vous. Comment puis-je vous aider ?',
+    en: 'Hello! I am the assistant of Cabinet ESSIMI-AVOCATS. I can help you with our services, fees, hours or booking an appointment. How can I help you?',
+  },
+  {
     keywords: ['rendez-vous', 'rdv', 'consultation', 'rencontrer', 'appointment', 'meet', 'schedule', 'book', 'réserver', 'disponible', 'voir', 'parler', 'entretien', 'premier'],
     fr: 'Pour prendre rendez-vous avec Maître ESSIMI ZIBI, appelez le +237 677 961 012, écrivez via WhatsApp ou utilisez la page Rendez-vous sur notre site.',
     en: 'To schedule an appointment with Maître ESSIMI ZIBI, call +237 677 961 012, write on WhatsApp or use the Rendez-vous page on our website.',
@@ -23,7 +28,7 @@ const FAQ = [
     en: 'We assist businesses in commercial law: company formation, commercial contracts, disputes, restructuring and OHADA compliance.',
   },
   {
-    keywords: ['contact', 'adresse', 'localisation', 'où', 'téléphone', 'address', 'location', 'phone', 'reach', 'joindre', 'bureau', 'yaoundé', 'cameroun', 'jean-paul', 'bp', 'boite postale'],
+    keywords: ['contact', 'adresse', 'localisation', 'telephone', 'address', 'location', 'phone', 'reach', 'joindre', 'yaoundé', 'cameroun', 'jean-paul', 'boite postale'],
     fr: 'Cabinet ESSIMI-AVOCATS — Avenue Jean-Paul II, Yaoundé, Cameroun. Tél : +237 677 961 012. Vous pouvez aussi nous écrire via le formulaire de contact.',
     en: 'Cabinet ESSIMI-AVOCATS — Avenue Jean-Paul II, Yaoundé, Cameroon. Tel: +237 677 961 012. You can also reach us via the contact form.',
   },
