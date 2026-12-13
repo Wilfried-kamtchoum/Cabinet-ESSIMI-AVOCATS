@@ -3,7 +3,7 @@ import './ChatBot.css';
 
 const FAQ = [
   {
-    keywords: ['rendez-vous', 'rdv', 'consultation', 'rencontrer', 'appointment', 'meet', 'schedule', 'book', 'réserver', 'disponible'],
+    keywords: ['rendez-vous', 'rdv', 'consultation', 'rencontrer', 'appointment', 'meet', 'schedule', 'book', 'réserver', 'disponible', 'voir', 'parler', 'entretien', 'premier'],
     fr: 'Pour prendre rendez-vous avec Maître ESSIMI ZIBI, appelez le +237 677 961 012, écrivez via WhatsApp ou utilisez la page Rendez-vous sur notre site.',
     en: 'To schedule an appointment with Maître ESSIMI ZIBI, call +237 677 961 012, write on WhatsApp or use the Rendez-vous page on our website.',
   },
@@ -13,7 +13,7 @@ const FAQ = [
     en: 'Cabinet ESSIMI has recognized expertise in OHADA law and arbitration, with references before the CCJA (Common Court of Justice and Arbitration).',
   },
   {
-    keywords: ['honoraires', 'tarif', 'prix', 'coût', 'frais', 'fees', 'cost', 'price', 'combien', 'payer'],
+    keywords: ['honoraires', 'tarif', 'prix', 'coût', 'frais', 'fees', 'cost', 'price', 'combien', 'payer', 'budget', 'gratuit', 'facturation'],
     fr: 'Les honoraires varient selon la nature et la complexité du dossier. Contactez-nous au +237 677 961 012 pour un premier entretien.',
     en: 'Fees vary depending on the nature and complexity of the case. Contact us at +237 677 961 012 for an initial consultation.',
   },
@@ -23,17 +23,17 @@ const FAQ = [
     en: 'We assist businesses in commercial law: company formation, commercial contracts, disputes, restructuring and OHADA compliance.',
   },
   {
-    keywords: ['contact', 'adresse', 'localisation', 'où', 'téléphone', 'address', 'location', 'phone', 'reach', 'joindre', 'bureau'],
+    keywords: ['contact', 'adresse', 'localisation', 'où', 'téléphone', 'address', 'location', 'phone', 'reach', 'joindre', 'bureau', 'yaoundé', 'cameroun', 'jean-paul', 'bp', 'boite postale'],
     fr: 'Cabinet ESSIMI-AVOCATS — Avenue Jean-Paul II, Yaoundé, Cameroun. Tél : +237 677 961 012. Vous pouvez aussi nous écrire via le formulaire de contact.',
     en: 'Cabinet ESSIMI-AVOCATS — Avenue Jean-Paul II, Yaoundé, Cameroon. Tel: +237 677 961 012. You can also reach us via the contact form.',
   },
   {
-    keywords: ['avocat', 'maître', 'essimi', 'georges', 'lawyer', 'attorney', 'counsel', 'barrister', 'fleurik', 'zibi', 'phd', 'docteur'],
+    keywords: ['avocat', 'maître', 'essimi', 'georges', 'lawyer', 'attorney', 'counsel', 'barrister', 'fleurik', 'zibi', 'phd', 'docteur', 'profil', 'biographie', 'parcours', 'qui', 'fondateur'],
     fr: 'Maître Georges Fleurik ESSIMI ZIBI est Docteur (PhD) en droit public, avocat au Barreau du Cameroun, expert en droit des affaires, droit OHADA et contentieux judiciaire.',
     en: 'Maître Georges Fleurik ESSIMI ZIBI holds a PhD in public law, is a lawyer at the Cameroon Bar, expert in business law, OHADA law and litigation.',
   },
   {
-    keywords: ['services', 'domaines', 'compétences', 'pratique', 'practice', 'areas', 'expertise', 'proposez', 'faites'],
+    keywords: ['services', 'domaines', 'compétences', 'pratique', 'practice', 'areas', 'expertise', 'proposez', 'faites', 'aide', 'aider', 'accompagner', 'besoin'],
     fr: 'Nos domaines : Conseil juridique, Contentieux, Droit des affaires, Droit OHADA, Arbitrage, Accompagnement des entreprises, Rédaction de documents juridiques.',
     en: 'Our practice areas: Legal advice, Litigation, Business law, OHADA law, Arbitration, Corporate support, Legal drafting.',
   },
@@ -43,12 +43,12 @@ const FAQ = [
     en: 'We represent and defend your interests before all Cameroonian courts, from first instance to higher jurisdictions.',
   },
   {
-    keywords: ['whatsapp', 'message', 'chat', 'write', 'écrire', 'envoyer', 'send'],
+    keywords: ['whatsapp', 'message', 'chat', 'write', 'écrire', 'envoyer', 'send', 'appel', 'appeler', 'numéro'],
     fr: 'Vous pouvez nous contacter directement via WhatsApp au +237 677 961 012 ou utiliser le formulaire de contact sur notre site.',
     en: 'You can contact us directly via WhatsApp at +237 677 961 012 or use the contact form on our website.',
   },
   {
-    keywords: ['horaire', 'heure', 'ouvert', 'ouverture', 'hours', 'open', 'fermé'],
+    keywords: ['horaire', 'heure', 'ouvert', 'ouverture', 'hours', 'open', 'fermé', 'quand', 'matin', 'soir', 'lundi', 'vendredi', 'semaine'],
     fr: 'Le cabinet est ouvert du lundi au vendredi, de 08h00 à 18h00. Pour toute urgence, contactez-nous via WhatsApp au +237 677 961 012.',
     en: 'The office is open Monday to Friday, from 8am to 6pm. For urgent matters, contact us via WhatsApp at +237 677 961 012.',
   },
@@ -63,7 +63,7 @@ const FAQ = [
     en: 'Maître ESSIMI ZIBI represented SNI — CCJA ruling n°022/2020 — and SAMOA COMPANY SARL — CCJA ruling n°152/2022.',
   },
   {
-    keywords: ['rédaction', 'contrat', 'acte', 'statut', 'document', 'drafting', 'deed'],
+    keywords: ['rédaction', 'contrat', 'acte', 'statut', 'document', 'drafting', 'deed', 'rédiger', 'analyser', 'protocole', 'accord', 'pacte'],
     fr: 'Nous rédigeons et analysons tous types de documents juridiques : contrats commerciaux, statuts de sociétés, protocoles d\'accord et actes légaux.',
     en: 'We draft and review all types of legal documents: commercial contracts, company statutes, memoranda of understanding and legal deeds.',
   },
